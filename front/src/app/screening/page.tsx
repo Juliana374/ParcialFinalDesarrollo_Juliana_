@@ -24,16 +24,16 @@ export default function ScreeningSeatsPage() {
       .then((res) => {
         const occupied = res.data
           .filter((r) => r.screeningId === screeningId)
-          .map((r) => r.bicicle);
+          .map((r) => r.bicycle);
         setReservedSeats(occupied);
       });
   }, [screeningId]);
 
   function toggleSeat(bicicleNumber: number) {
-    if (selectedbicicles.includes(bicicleNumberNumber)) {
-      setSelectedbicicleNumbers(selectedSeats.filter((s) => s !== bicleNumber));
+    if (selectedbicycles.includes(bicycleNumberNumber)) {
+      setSelectedbicycleNumbers(selectedbycicle.filter((s) => s !== bicycleNumber));
     } else {
-      setSelectedbicles([...selectedSeats, bicicleNumberNumber]);
+      setSelectedbicycles([...selectedSeats, bicicleNumberNumber]);
     }
   }
 
